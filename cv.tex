@@ -1,0 +1,196 @@
+% LaTeX Curriculum Vitae Template
+%
+% Copyright (C) 2004-2009 Jason Blevins <jrblevin@sdf.lonestar.org>
+% http://jblevins.org/projects/cv-template/
+%
+% You may use use this document as a template to create your own CV
+% and you may redistribute the source code freely. No attribution is
+% required in any resulting documents. I do ask that you please leave
+% this notice and the above URL in the source code if you choose to
+% redistribute this file.
+
+\documentclass[letterpaper]{article}
+
+\usepackage{xcolor}
+\definecolor{darkblue}{RGB}{30,65,120}
+\usepackage[colorlinks=true,urlcolor=darkblue]{hyperref}
+\usepackage{geometry}
+
+\def\name{Andrew Calcan}
+
+\def\footerlink{}%https://carma.newcastle.edu.au/scott/}
+
+% The following metadata will show up in the PDF properties
+\hypersetup{
+  colorlinks = true,
+  urlcolor = darkblue,
+  pdfauthor = {\name},
+  pdfkeywords = {economics, statistics, mathematics},
+  pdftitle = {\name: Curriculum Vitae},
+  pdfsubject = {Curriculum Vitae},
+  pdfpagemode = UseNone
+}
+
+\geometry{
+  body={6.5in, 8.5in},
+  left=1.0in,
+  top=1.25in
+}
+
+% Customize page headers
+\pagestyle{myheadings}
+\markright{\name}
+\thispagestyle{empty}
+
+% Custom section fonts
+\usepackage{sectsty}
+\sectionfont{\rmfamily\mdseries\Large}
+\subsectionfont{\rmfamily\mdseries\itshape\large}
+
+% Other possible font commands include:
+% \ttfamily for teletype,
+% \sffamily for sans serif,
+% \bfseries for bold,
+% \scshape for small caps,
+% \normalsize, \large, \Large, \LARGE sizes.
+
+% Don't indent paragraphs.
+\setlength\parindent{0em}
+
+% Make lists without bullets
+\renewenvironment{itemize}{
+  \begin{list}{}{
+    \setlength{\leftmargin}{1.5em}
+  }
+}{
+  \end{list}
+}
+
+\begin{document}
+{\huge \name}
+
+\vspace{0.25in}
+
+\begin{minipage}{0.45\linewidth}
+PhD Candidate \\
+Centre for Optimisation and Decision Science in the School of Electrical Engineering, Computing and Mathematical Sciences \\
+  Curtin University, Bentley WA 6102 \\
+\end{minipage}
+\begin{minipage}{0.45\linewidth}
+  \begin{tabular}{ll}
+    Phone: & 0449 780 436 \\
+    %Fax: &  +61 (42) 219-3478 \\
+    Email: & \href{}{\tt  andrew.calcan@student.curtin.edu.au}
+    %Homepage: & \href{https://carma.newcastle.edu.au/scott/}{\tt https://carma.newcastle.edu.au/scott/} \\
+  \end{tabular}
+\end{minipage}
+
+\section*{Education}
+
+\begin{itemize}
+    \item PhD Candiate, Curtin University, expected completion 2028.
+    \begin{itemize}
+        \item Supervisors: \href{https://profiles.curtin.edu.au/15185-victor-calo}{Victor M. Calo} and \href{https://sites.google.com/view/scottlindstrom/}{Scott B. Lindstrom}
+        \item Thesis: New operator splitting methods with
+applications to sparse applications in data science and machine learning
+    \end{itemize}
+    \item Mathematical Sciences (first class Honours), Curtin University. \begin{itemize}
+  	\item Supervisor: Scott B. Lindstrom
+  	\item Dissertation: The alternating direction method of multipliers and Douglas--Rachford method duality for variational inclusion problems and applications
+    \end{itemize}
+
+    \item B.S. Industrial and Applied Mathematics, Curtin University.
+    \begin{itemize}
+    \item Supervisor: Scott B. Lindstrom
+    \item Project: Dynamics driven learning for signal recovery
+    \end{itemize}
+\end{itemize}
+
+%\section*{Past positions}
+
+\section*{Research}
+
+\begin{itemize}
+	\item My research focuses on the development and analysis of algorithms for modern large-scale optimisation problems and variational inclusions. I often draw upon the tools of convex analysis, monotone operator theory, and duality. My methods have applications in physics, finance, statistics, and machine learning. My expertise lies primarily in operator splitting algorithms, fixed-point recursions, and inexact augmented Lagrangian methods.
+\end{itemize}
+
+\section*{Articles}
+
+\begin{itemize}
+
+\item Andrew Calcan, Scott B. Lindstrom. ``Least absolute deviations regression with nonconvex sparse
+regularisation." (in preparation).
+\item Andrew Calcan, Alberto De Marchi, Scott B. Lindstrom. ``\href{https://arxiv.org/abs/2610.29548}{Algorithm duality from resolvent Moreau identities}." \emph{arXiv preprint}, 2026
+\item Andrew Calcan, Jordan Collard, Alberto De Marchi, Scott B. Lindstrom. ``\href{https://arxiv.org/abs/2605.18158}{Resolvent Moreau identities without monoticity: theory and applications to Gabay duality, Douglas--Rachford and ADMM}." \emph{arXiv preprint}, 2026
+\end{itemize}
+
+\subsection*{Publications}
+
+\begin{itemize}
+\item Andrew Calcan, Scott B. Lindstrom. ``\href{https://www.aimspress.com/article/id/6628563fba35de6339c6eee0}{The ADMM algorithm for audio signal recovery and performance modification with the dual Douglas--Rachford dynamical system}.'' \emph{AIMS Mathematics}, (2024), 9(6). doi: 10.3934/math.2024712
+
+\end{itemize}
+
+\section*{Talks}
+
+%\todo[inline]{List all talks you have given and all that \textbf{you are scheduled} to give in the next year (you don't need to list future scheduled milestones). That includes talks for Maths Student Connect Seminar. Have a look at these examples.}
+
+\begin{itemize}
+	\item 2026. Computational Techniques and Applications Conference, University of Sydney, Modern Optimisation Special Session. ``Alternating direction primal-dual algorithms for quadratically-regularised optimisation."
+	\item 2026. 70\textsuperscript{th} Meeting of the Australian Mathematical Society, University of Western Australia. ``From dynamical systems to optimisation algorithms via duality theory."
+	\item 2026. \href{https://wombat.mocao.org/}{Workshop on Optimisation, Metric Bounds, Approximation and Transversality}, University of Melbourne. ``Smooth approximation techniques and primal-dual methods."
+	\item 2026. Australian Institute of Physics (AIP), Western Australia Conference, Curtin University. ``From dynamical systems to optimisation algorithms."
+    	\item 2026. MS\textsuperscript{2}C, Curtin University. ``An introduction to nonsmooth optimisation with proximal algorithms."
+    	\item 2025. \href{https://sites.google.com/view/siam-sc-kyoto/event/seminar-2025/9th-seminar}{Kyoto University Society for Industrial and Applied Mathematics (RIMS) Student Chapter 9\textsuperscript{th} Seminar}, ``The alternating direction method of multipliers for manifold and nonconvex optimisation."
+    	\item 2025. \href{https://sites.google.com/view/conto2025}{Cones: Theory and Optimisation Workshop}, Research Institute for Mathematical Sciences, Kyoto University. ``Beyond conic optimization: operator splitting for sparse models with nonconvex regularisation.''
+    	\item 2025. Guest Seminar, RIMS, Kyoto University. ``Operator splitting methods and algorithmic duality.''
+    	\item 2025. Curtin School of Electrical Engineering, Computing and Mathematical Sciences Milestone Presentations. ``New operator splitting methods with applications to sparse applications in data science and machine learning.''
+    	\item 2025. \href{https://www.matrix-inst.org.au/events/splitting-algorithms-advances-challenges-and-opportunities/}{Splitting Algorithms-- Advances, Challenges, and Opportunities MATRIX Research Programme}, Creswick, Victoria. ``Duality and Smooth Approximation Approaches to ADMM
+    Acceleration.''
+	\item 2024. Honours Thesis Seminar, Curtin University. ``The alternating direction method of multipliers and Douglas--Rachford method duality for variational inclusion problems and applications.''
+	\item 2024. Curtin School of Electrical Engineering, Computing and Mathematical Sciences Student Connect Seminar. ``Efficient sparse recovery for signal processing.''
+	\item 2023. Industrial Mathematics Project Completion Seminar, Curtin University. ``Dynamics driven learning for signal recovery.''
+\end{itemize}
+
+\section*{Visits}
+\begin{itemize}
+	 \item 2025. RIMS, Kyoto University. 13 November--13 December. 
+\end{itemize}
+
+\section*{Travel grants and funding}
+\begin{itemize}
+	\item 2026. Funding awarded by the Australian Mathematical Society special interest group Mathematics of Computation and Optimisation (MOCAO) to attend the Workshop on Optimisation, Metric Bounds, Approximation and Transversality.
+	\item 2025. Funding awarded by MATRIX, the Australian Mathematical Society, and MOCAO to attend the Splitting Algorithms-- Advances, Challenges, and Opportunities Research Programme. 
+	\item 2025--2028. John Curtin Graduate Research Scholarship, AUD \$131,250. 
+\end{itemize}
+
+\section*{Further Information}
+\begin{itemize}
+	\item Computation: Matlab, Python, Geogebra, Maple, Cinderella, LaTex\vspace{-0.15cm}
+\end{itemize}
+
+
+
+
+\bigskip
+
+% Footer
+\begin{center}
+  \begin{footnotesize}
+    Last updated: \today \\
+    \href{\footerlink}{\texttt{\footerlink}}
+  \end{footnotesize}
+\end{center}
+
+
+
+
+
+
+
+
+
+
+
+
+\end{document}
